@@ -1,0 +1,16 @@
+.venv/
+.git/
+.pytest_cache/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.json.key
+*credentials*.json
+service-account*.json
+saida/
+public/
+frontend/node_modules/
+*.log
+*.zip
